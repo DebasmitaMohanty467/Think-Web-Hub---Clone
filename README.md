@@ -29,7 +29,7 @@ project-root/
 ---
 
 The project is live!  
-👉 **[View Live Demo](https://think-web-hub.netlify.app/)**
+👉 **[View Live Demo](https://think-web-hub-clone.netlify.app/)**
 
 ---
 ---
